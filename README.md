@@ -8,7 +8,6 @@ Claude Code のスキル、plugin、設定、hook を作って公開していま
 
 | repo | 内容 |
 |---|---|
-| [claude-code-config](https://github.com/DaichiHoshina/claude-code-config) | Claude Code の設定一式 (commands / skills / agents / hooks) |
 | [spec-ramo](https://github.com/DaichiHoshina/spec-ramo) | 仕様を PR 単位の Phase に分けて進める spec 駆動開発の plugin |
 | [skill-template](https://github.com/DaichiHoshina/skill-template) | 単独の公開スキルを作るための雛形と、公開前の検査 script |
 
