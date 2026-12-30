@@ -2,15 +2,6 @@
   <img src="./assets/hero-profile-washi.png" width="100%" alt="daidai — Backend Engineer. Go and TypeScript. Simple systems, clear boundaries, maintainable code." />
 </p>
 
-## Claude Code のツールを作っています
-
-Claude Code のスキル、plugin、設定、hook を作って公開しています。日々の開発で使う中で足りないものを、1 つずつ形にしています
-
-| repo | 内容 |
-|---|---|
-| [spec-ramo](https://github.com/DaichiHoshina/spec-ramo) | 仕様を PR 単位の Phase に分けて進める spec 駆動開発の plugin |
-| [skill-template](https://github.com/DaichiHoshina/skill-template) | 単独の公開スキルを作るための雛形と、公開前の検査 script |
-
 ## その他のプロジェクト
 
 <p align="center">
